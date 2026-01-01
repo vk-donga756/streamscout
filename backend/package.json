@@ -1,0 +1,31 @@
+{
+  "name": "streamscout-backend",
+  "version": "1.0.0",
+  "description": "StreamScout Backend - Movie Search Engine",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "movie",
+    "search",
+    "omdb",
+    "tmdb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "fuse.js": "^7.1.0",
+    "node-cache": "^5.1.2",
+    "openai": "^6.9.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
